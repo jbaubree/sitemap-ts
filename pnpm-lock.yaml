@@ -186,7 +186,7 @@ importers:
         version: 10.0.0
       xml-formatter:
         specifier: ^3.7.0
-        version: 3.7.0
+        version: 3.8.1
     devDependencies:
       '@antfu/eslint-config':
         specifier: ^10.0.0
@@ -3521,16 +3521,16 @@ packages:
     resolution: {integrity: sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA==}
     engines: {node: '>=0.10.0'}
 
-  xml-formatter@3.7.0:
-    resolution: {integrity: sha512-+8qTc3zv2UcJ1v9IsSIce37Dl4MQG14Cp7tWrwmy202UaI1wqRukw5QMX1JHsV+DX64yw77EgGsj2s5wGvuMbQ==}
-    engines: {node: '>= 16'}
+  xml-formatter@3.8.1:
+    resolution: {integrity: sha512-JK68IKST2AlvPLv5C7nI8scLnXeAtIOnCtuf3FRpIv9C4JykvDCO+oLoEioDupGeZvHAlHOt7IFpnbMjv3DGvw==}
+    engines: {node: '>= 20'}
 
   xml-name-validator@5.0.0:
     resolution: {integrity: sha512-EvGK8EJ3DhaHfbRlETOWAS5pO9MZITeauHKJyb8wyajUfQUenkIg2MvLDTZ4T/TgIcm3HU0TFBgWWboAZ30UHg==}
     engines: {node: '>=18'}
 
-  xml-parser-xo@4.1.6:
-    resolution: {integrity: sha512-mXbSNSM+rIwndoxSwmFa83bOdeP8G/cOGr7XvxA67X7ebCzoAuVez9JYDCDub3zRDNBZxIbfjuXLSsamr7NfwQ==}
+  xml-parser-xo@4.1.8:
+    resolution: {integrity: sha512-hNMTgv5LcTWg9gVhvbQbLNN2lP6wVnKreKylaSU9T9Ga23WuNuJoSUaFKqrPMgorioaVUfChNwUSxLtwUb//4w==}
     engines: {node: '>= 20'}
 
   yaml-eslint-parser@2.1.0:
@@ -6725,13 +6725,13 @@ snapshots:
 
   word-wrap@1.2.5: {}
 
-  xml-formatter@3.7.0:
+  xml-formatter@3.8.1:
     dependencies:
-      xml-parser-xo: 4.1.6
+      xml-parser-xo: 4.1.8
 
   xml-name-validator@5.0.0: {}
 
-  xml-parser-xo@4.1.6: {}
+  xml-parser-xo@4.1.8: {}
 
   yaml-eslint-parser@2.1.0:
     dependencies:
